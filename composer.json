@@ -1,0 +1,42 @@
+{
+    "name": "sarkhanrasimoghlu/laravel-asanimza",
+    "description": "Laravel package for Asan İmza mobile authentication and digital signing via JSON-RPC 2.0 proxy API",
+    "keywords": [
+        "laravel",
+        "asan-imza",
+        "asanimza",
+        "authentication",
+        "digital-signature",
+        "e-signature",
+        "azerbaijan"
+    ],
+    "homepage": "https://github.com/Rasimoghlu/laravel-asanimza",
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Sarkhan Rasimoghlu",
+            "email": "sarkhan.rasimoghlu@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "laravel/framework": "^12.0",
+        "guzzlehttp/guzzle": "^7.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sarkhanrasimoghlu\\AsanImza\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Sarkhanrasimoghlu\\AsanImza\\AsanImzaServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

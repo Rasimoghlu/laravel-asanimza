@@ -1,0 +1,16 @@
+<?php
+
+namespace Sarkhanrasimoghlu\AsanImza\Enums;
+
+enum SignStatus: string
+{
+    case SIGNATURE_CREATED = 'SIGNATURE_CREATED';
+    case OUTSTANDING_TRANSACTION = 'OUTSTANDING_TRANSACTION';
+    case NOT_VALID = 'NOT_VALID';
+    case EXPIRED_TRANSACTION = 'EXPIRED_TRANSACTION';
+    case USER_CANCEL = 'USER_CANCEL';
+    case MID_NOT_READY = 'MID_NOT_READY';
+    case SENDING_ERROR = 'SENDING_ERROR';
+    case SIM_ERROR = 'SIM_ERROR';
+    case INTERNAL_ERROR = 'INTERNAL_ERROR';
+}
